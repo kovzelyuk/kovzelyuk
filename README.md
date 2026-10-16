@@ -23,4 +23,4 @@ Most of the software I work on isn't public.
 
 My professional work lives in private company or client repositories, while **Voidborne Tactics** is a passion project I build in my spare time.
 
-[LinkedIn](https://www.linkedin.com/in/denis-k-99841a79) · [Voidborne Tactics](https://perevodgames.github.io/)
+[LinkedIn](https://www.linkedin.com/in/denis-k-99841a79) · [Voidborne Tactics](https://perevodgames.github.io/) · [Itch.io](https://skazochnick.itch.io/)
