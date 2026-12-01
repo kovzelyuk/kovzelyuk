@@ -19,6 +19,7 @@ Building distributed APIs in aviation, including payments, booking and reservati
 I design, build, and publish games solo using **Godot 4**. That means owning the full lifecycle: architecture, gameplay, UI, testing, releases, analytics, and player support.
 
 - **[Voidborne Tactics](https://perevodgames.github.io/)** — A turn-based sci-fi fleet tactics game with ship customization, tactical combat, and progression systems. Available on Google Play.
+- **[Siegefolk](https://skazochnick.itch.io/siegefolk)** — A hero-based fantasy tower defense game combining action combat, defensive construction, and unique hero abilities. Features solo gameplay with AI companions and up to 4-player co-op.
 - **[TowerBound](https://skazochnick.itch.io/towerbound)** — A fantasy card strategy game built around resource management, tower construction, and upgradeable cards.
 - **[DoodleFin](https://skazochnick.itch.io/doodlefin)** — A cozy aquarium sandbox where players draw fish and bring them to life.
 
